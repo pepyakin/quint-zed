@@ -1,0 +1,11 @@
+# Build outputs
+target/
+extension.wasm
+grammars/
+
+# Local packaging outputs
+quint-zed-dist/
+quint-zed-scratch/
+
+# OS/editor noise
+.DS_Store

@@ -1,0 +1,15 @@
+name = "Quint"
+grammar = "quint"
+path_suffixes = ["qnt"]
+line_comments = ["// "]
+block_comment = { start = "/*", prefix = " * ", end = " */", tab_size = 1 }
+tab_size = 2
+autoclose_before = ";:.,=}])>"
+word_characters = ["'"]
+
+brackets = [
+  { start = "{", end = "}", close = true, newline = true },
+  { start = "[", end = "]", close = true, newline = true },
+  { start = "(", end = ")", close = true, newline = true },
+  { start = "\"", end = "\"", close = true, newline = false, not_in = ["comment", "string"] },
+]

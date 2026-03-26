@@ -1,0 +1,16 @@
+id = "quint"
+name = "Quint"
+description = "Quint language support for Zed."
+version = "0.1.0"
+schema_version = 1
+authors = ["Sergei Shulepov <s.pepyakin@gmail.com>"]
+repository = "https://github.com/pepyakin/quint-zed"
+
+[language_servers.quint_language_server]
+name = "quint-language-server"
+language = "Quint"
+
+[grammars.quint]
+repository = "https://github.com/pepyakin/quint-zed"
+commit = "main"
+path = "vendor/tree-sitter-quint"
