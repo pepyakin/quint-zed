@@ -12,5 +12,5 @@ language = "Quint"
 
 [grammars.quint]
 repository = "https://github.com/pepyakin/quint-zed"
-commit = "main"
+commit = "2e210ffd4d2171787b2e443b09d0f88fbc34c75e"
 path = "vendor/tree-sitter-quint"

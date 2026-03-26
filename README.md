@@ -34,4 +34,4 @@ npm i -g @informalsystems/quint-language-server
 
 ## Publishing Note
 
-`extension.toml` points the grammar repository to this extension repo and uses `path = "vendor/tree-sitter-quint"`. Before publishing, replace `commit = "main"` with a pinned commit SHA from your repository.
+`extension.toml` points the grammar repository to this extension repo and uses `path = "vendor/tree-sitter-quint"`. Whenever you update the vendored grammar, bump `commit = "..."` to the latest repository commit SHA.
